@@ -45,9 +45,9 @@
 
 **Backend Java**
 
-- 🎓 [**Sistema de Academia**](https://github.com/thiago-deones/spring-boot-estudos/tree/main/02-sistemaAcademia) — API REST com Spring Boot, PostgreSQL, paginação, validações e tratamento de exceções.
-- 📚 [**Sistema de Livraria**](https://github.com/thiago-deones/spring-boot-estudos/tree/main/03-livraria) — Projeto com testes unitários utilizando JUnit e Mockito.
-- 🛒 [**Sistema de Pedidos**](https://github.com/thiago-deones/spring-boot-estudos/tree/main/04-pedidos) — Modelagem de entidades e relacionamentos para gerenciamento de pedidos.
+- 🎓 [**Sistema de Academia**](https://github.com/thiago-deones/spring-boot-estudos/tree/master/02-sistemaAcademia) — API REST com Spring Boot, PostgreSQL, paginação, validações e tratamento de exceções.
+- 📚 [**Sistema de Livraria**](https://github.com/thiago-deones/spring-boot-estudos/tree/master/03-livraria) — Projeto com testes unitários utilizando JUnit e Mockito.
+- 🛒 [**Sistema de Pedidos**](https://github.com/thiago-deones/spring-boot-estudos/tree/master/04-pedidos) — Modelagem de entidades e relacionamentos para gerenciamento de pedidos.
 
 **Aplicação Web**
 
