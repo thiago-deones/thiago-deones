@@ -6,7 +6,7 @@
 
 💼 Experiência anterior em Administração e Gestão, trazendo visão de negócios, organização e resolução de problemas para o desenvolvimento de software.
 
-🌐 **Meu Portfólio:** [Acesse meu portfólio]([URL_DO_SEU_PORTFOLIO](https://thiago-portfolio-eight.vercel.app/))
+🌐 **Meu Portfólio:** [Acesse meu portfólio](https://thiago-portfolio-eight.vercel.app/)
 
 ---
 
