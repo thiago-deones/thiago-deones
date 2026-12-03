@@ -1,49 +1,76 @@
-# 👋 Olá, eu sou o Thiago Deones
+# 👋 Olá, eu sou Thiago Deones
 
-👨‍💻 **Desenvolvedor Backend** | Formado em **Análise e Desenvolvimento de Sistemas (ADS)**  
-💼 Bagagem prévia na área de Administração, unindo visão de negócios com solução de problemas em código.  
-🎯 Focado na construção de sistemas performáticos, APIs RESTful e modelagem de banco de dados.
+💻 **Desenvolvedor Backend Java Júnior** | Graduado em **Análise e Desenvolvimento de Sistemas (ADS)**
+
+🎯 Foco em desenvolvimento de APIs REST, aplicações com Java e Spring Boot e persistência de dados com PostgreSQL.
+
+💼 Experiência anterior em Administração e Gestão, trazendo visão de negócios, organização e resolução de problemas para o desenvolvimento de software.
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas
+### 🛠️ Tecnologias e Ferramentas
 
-**Linguagens & Frameworks**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+**Banco de Dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Testes**
+
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
+
+**Desenvolvimento e Ferramentas**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Frontend**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Banco de Dados & Ferramentas**
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+---
+
+### 🚀 Projetos em Destaque
+
+**Backend Java**
+
+- 🎓 [**Sistema de Academia**](https://github.com/thiago-deones/spring-boot-estudos/tree/main/02-sistemaAcademia) — API REST com Spring Boot, PostgreSQL, paginação, validações e tratamento de exceções.
+- 📚 [**Sistema de Livraria**](https://github.com/thiago-deones/spring-boot-estudos/tree/main/03-livraria) — Projeto com testes unitários utilizando JUnit e Mockito.
+- 🛒 [**Sistema de Pedidos**](https://github.com/thiago-deones/spring-boot-estudos/tree/main/04-pedidos) — Modelagem de entidades e relacionamentos para gerenciamento de pedidos.
+
+**Aplicação Web**
+
+- 🍞 [**Panificadora Canário**](https://padaria-canario.vercel.app/) — Aplicação web desenvolvida com React, TypeScript e Supabase.
 
 ---
 
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thiago-deones&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-deones&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Linguagens mais usadas" />
+  <img src="https://streak-stats.demolab.com?user=thiago-deones&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thiago-deones&theme=tokyo-night&hide_border=true" alt="Gráfico de atividade" />
 </div>
 
 ---
 
-### 🚀 Projetos em Destaque
+### 📬 Contato
 
-- 🛒 **[CRUD de Produtos em React](https://github.com/thiago-deones/arquitetura-aplicacao-WEB/tree/main/demo)** — Aplicação web para gerenciamento e fluxo de produtos.
-- 🎓 **[Cadastro de Alunos com API](https://github.com/thiago-deones/programacao-web/tree/main/api)** — API desenvolvida para controle acadêmico e manipulação de dados.
-
----
-
-### 📬 Conecte-se comigo
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-deones)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiago.deones@email.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thiagodeones)
-[![X](https://img.shields.io/badge/Twitter/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/TDeones)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-deones/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thiago-deones)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiago.deones@gmail.com)
 
 ---
 
-💡 *Em busca contínua de evolução em arquitetura de software e sistemas distribuídos.*
+💡 Em constante evolução, aprofundando conhecimentos em Java, Spring Boot, arquitetura de software e desenvolvimento Backend.
